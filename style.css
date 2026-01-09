@@ -1,0 +1,131 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+
+    
+}
+
+.header {
+    background-color: #1f2937;
+
+    display: flex;
+    justify-content: space-between;
+    padding-left: 200px;
+    padding-right: 200px;
+
+}
+
+ul {
+display: flex;
+gap: 17px;
+list-style: none;
+margin-right: 10px;
+align-items: center;
+color: #f9faf8;
+padding-left: 0px;
+}
+
+.pheader {
+    font-size: 48px;
+    color: #ffffff;
+    font-weight: 900;
+}
+
+.secondheaderp {
+    margin-top: 5px;
+}
+
+.page-intro {
+      background-color: #1f2937;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 400px;
+      padding-left: 200px;
+    padding-right: 200px;
+}
+
+.pheader {
+    margin-bottom: 5px;
+}
+
+.image {
+  margin-top: 48px;
+  
+}
+
+
+.secondheaderp {
+    font-size: 18px;
+    color: #ffffff;
+
+}
+
+.logo-here {
+    font-size: 24px;
+    color: #f9faf8;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+.some-random-information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 350px;
+    justify-content: space-between;
+}
+.some-random-test {
+    margin-top: 50px;
+}
+
+.pics {
+    gap: 15px;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.call-to-action {
+    background-color: #3382f6;
+    color: #f9faf8;
+    margin: 170px;
+}
+.call {
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.quote {
+    background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+.footer {
+     background-color: #1f2937;
+     color: #f9faf8;
+     display: flex;
+     justify-content: center;
+     font-size: large;
+}
+
+.quote-paragraph {
+    padding: 90px;
+    margin-left: 250px;
+    margin-right: 250px;
+}
+
+button {
+    width: 100px;
+    height: 40px;
+    color: #f9faf8;
+    background-color: transparent;
+    border-color:#f9faf8
+}
+
